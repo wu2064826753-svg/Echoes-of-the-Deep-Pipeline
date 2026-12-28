@@ -1,0 +1,146 @@
+{
+  "version": "12.1.2",
+  "layers_top_to_bottom": {
+    "ED01_Helmet": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Trim",
+      "Teal",
+      "Rubber",
+      "Nickel",
+      "Ink",
+      "Copper",
+      "Bronze",
+      "Brass",
+      "Layer 1"
+    ],
+    "ED02_Twins": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Bare metal / scuffs",
+      "Webbing",
+      "Trim",
+      "Rubber",
+      "Red",
+      "Ochre",
+      "Nickel",
+      "Navy",
+      "Ivory",
+      "Ink",
+      "Bronze",
+      "Brass",
+      "Layer 1"
+    ],
+    "ED03_Chest": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Bare metal / scuffs",
+      "Webbing",
+      "Rubber",
+      "Ochre",
+      "Nickel",
+      "Navy",
+      "Ivory",
+      "Ink",
+      "Foam",
+      "Bronze",
+      "Brass",
+      "Layer 1"
+    ],
+    "ED04_Lamp": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Bare metal / scuffs",
+      "Webbing",
+      "Rubber",
+      "Reflector",
+      "Red",
+      "Ochre",
+      "Nickel",
+      "Navy",
+      "Ivory",
+      "Ink",
+      "Glass",
+      "Brass",
+      "Layer 1"
+    ],
+    "ED05_Gauge": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Bare metal / scuffs",
+      "Rubber",
+      "Red",
+      "Nickel",
+      "Ivory",
+      "Ink",
+      "Glass",
+      "Bronze",
+      "Brass",
+      "Layer 1"
+    ],
+    "ED06_Sample": [
+      "Trapped salt",
+      "Verdigris",
+      "Burnished edges",
+      "Bare metal / scuffs",
+      "Trim",
+      "Rubber",
+      "Nickel",
+      "Navy",
+      "Ivory",
+      "Glass",
+      "Bronze",
+      "Brass",
+      "Layer 1"
+    ]
+  },
+  "baked_maps": {
+    "ED01_Helmet": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ],
+    "ED02_Twins": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ],
+    "ED03_Chest": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ],
+    "ED04_Lamp": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ],
+    "ED05_Gauge": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ],
+    "ED06_Sample": [
+      "Normal",
+      "AO",
+      "WorldSpaceNormal",
+      "Curvature",
+      "Position"
+    ]
+  }
+}
